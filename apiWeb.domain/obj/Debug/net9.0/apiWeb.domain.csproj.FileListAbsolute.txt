@@ -1,0 +1,11 @@
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.domain/bin/Debug/net9.0/apiWeb.domain.deps.json
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.domain/bin/Debug/net9.0/apiWeb.domain.dll
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.domain/bin/Debug/net9.0/apiWeb.domain.pdb
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.domain/obj/Debug/net9.0/apiWeb.domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.domain/obj/Debug/net9.0/apiWeb.domain.AssemblyInfoInputs.cache
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.domain/obj/Debug/net9.0/apiWeb.domain.AssemblyInfo.cs
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.domain/obj/Debug/net9.0/apiWeb.domain.csproj.CoreCompileInputs.cache
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.domain/obj/Debug/net9.0/apiWeb.domain.dll
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.domain/obj/Debug/net9.0/refint/apiWeb.domain.dll
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.domain/obj/Debug/net9.0/apiWeb.domain.pdb
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.domain/obj/Debug/net9.0/ref/apiWeb.domain.dll

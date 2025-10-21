@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "C25LL58w9xM=",
+  "success": true,
+  "projectFilePath": "/home/jhonse/Escritorio/Jhonse C#/apiWeb.Api/apiWeb.Api.csproj",
+  "expectedPackageFiles": [
+    "/home/jhonse/.nuget/packages/microsoft.aspnetcore.openapi/9.0.4/microsoft.aspnetcore.openapi.9.0.4.nupkg.sha512",
+    "/home/jhonse/.nuget/packages/microsoft.openapi/1.6.17/microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "apiWeb.infrastructure/1.0.0": {
+        "dependencies": {
+          "apiWeb.application": "1.0.0"
+        },
+        "runtime": {
+          "apiWeb.infrastructure.dll": {}
+        }
+      },
+      "apiWeb.application/1.0.0": {
+        "runtime": {
+          "apiWeb.application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "apiWeb.infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "apiWeb.application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

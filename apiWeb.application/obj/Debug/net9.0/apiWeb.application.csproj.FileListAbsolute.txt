@@ -1,0 +1,11 @@
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.application/bin/Debug/net9.0/apiWeb.application.deps.json
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.application/bin/Debug/net9.0/apiWeb.application.dll
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.application/bin/Debug/net9.0/apiWeb.application.pdb
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.application/obj/Debug/net9.0/apiWeb.application.GeneratedMSBuildEditorConfig.editorconfig
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.application/obj/Debug/net9.0/apiWeb.application.AssemblyInfoInputs.cache
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.application/obj/Debug/net9.0/apiWeb.application.AssemblyInfo.cs
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.application/obj/Debug/net9.0/apiWeb.application.csproj.CoreCompileInputs.cache
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.application/obj/Debug/net9.0/apiWeb.application.dll
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.application/obj/Debug/net9.0/refint/apiWeb.application.dll
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.application/obj/Debug/net9.0/apiWeb.application.pdb
+/home/jhonse/Escritorio/Jhonse C#/apiWeb.application/obj/Debug/net9.0/ref/apiWeb.application.dll
